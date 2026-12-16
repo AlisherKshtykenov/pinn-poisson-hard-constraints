@@ -1,0 +1,9 @@
+[project]
+name = "pinn-poisson"
+version = "0.1.0"
+description = "Soft vs hard Dirichlet boundary conditions in a PINN for a heterogeneous Poisson equation"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.9", "numpy>=2", "pandas>=2.2", "scipy>=1.14", "torch>=2.6"]
+
+[dependency-groups]
+dev = ["ipykernel", "jupyter", "nbclient", "nbformat"]
