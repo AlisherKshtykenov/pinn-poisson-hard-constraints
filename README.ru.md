@@ -1,6 +1,6 @@
 # Жёсткие и мягкие граничные условия в PINN: неоднородное уравнение Пуассона
 
-[English](README.md) · [Отчёт](REPORT.ru.md) · [Ноутбук](notebooks/pinn_poisson.ipynb)
+[English](README.md) · [Руководство к защите](defense/GUIDE.ru.md) · [Слайды](defense/slides.pdf) · [Отчёт PDF](defense/report.pdf) · [Отчёт](REPORT.ru.md) · [Ноутбук](notebooks/pinn_poisson.ipynb)
 
 Задача описывает стационарный перенос тепла в неоднородном материале:
 

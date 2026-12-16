@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![License](https://img.shields.io/badge/license-MIT-green)
 
-[Русская версия](README.ru.md) · [Полный отчёт](REPORT.ru.md) · [Notebook](notebooks/pinn_poisson.ipynb)
+[Русская версия](README.ru.md) · [Defence guide (RU)](defense/GUIDE.ru.md) · [Slides](defense/slides.pdf) · [Report PDF](defense/report.pdf) · [Полный отчёт](REPORT.ru.md) · [Notebook](notebooks/pinn_poisson.ipynb)
 
 The problem is stationary heat transfer in a non-uniform material:
 
